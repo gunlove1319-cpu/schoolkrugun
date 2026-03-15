@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Class Timetable | ตารางเรียนพรีเมียม</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ตารางเรียน</h1>
+            <p class="subtitle">ปีการศึกษา 2567 | ภาคเรียนที่ 1</p>
+        </header>
+
+        <div class="timetable-wrapper">
+            <div class="timetable" id="mainTimetable">
+                <!-- Header: Days -->
+                <div class="time-cell"></div>
+                <div class="header-cell" data-day="1">จันทร์</div>
+                <div class="header-cell" data-day="2">อังคาร</div>
+                <div class="header-cell" data-day="3">พุธ</div>
+                <div class="header-cell" data-day="4">พฤหัสบดี</div>
+                <div class="header-cell" data-day="5">ศุกร์</div>
+
+                <!-- Row 1: 08:30 - 10:30 -->
+                <div class="time-cell">08:30 - 10:30</div>
+                <div class="class-card math" data-day="1">
+                    <span class="class-name">Mathematics</span>
+                    <span class="class-info">คณิตศาสตร์เพิ่มเติม</span>
+                    <div class="class-room">📍 Room 402</div>
+                </div>
+                <div class="class-card science" data-day="2">
+                    <span class="class-name">Physics</span>
+                    <span class="class-info">ฟิสิกส์พื้นฐาน</span>
+                    <div class="class-room">📍 Lab 1</div>
+                </div>
+                <div class="class-card english" data-day="3">
+                    <span class="class-name">English</span>
+                    <span class="class-info">ภาษาอังกฤษสื่อสาร</span>
+                    <div class="class-room">📍 Room 205</div>
+                </div>
+                <div class="class-card thai" data-day="4">
+                    <span class="class-name">Thai Language</span>
+                    <span class="class-info">ภาษาไทยพิจารณ์</span>
+                    <div class="class-room">📍 Room 101</div>
+                </div>
+                <div class="class-card science" data-day="5">
+                    <span class="class-name">Biology</span>
+                    <span class="class-info">ชีววิทยาศาสตร์</span>
+                    <div class="class-room">📍 Lab 3</div>
+                </div>
+
+                <!-- Row 2: 10:30 - 12:30 -->
+                <div class="time-cell">10:30 - 12:30</div>
+                <div class="class-card science" data-day="1">
+                    <span class="class-name">Chemistry</span>
+                    <span class="class-info">เคมีวิเคราะห์</span>
+                    <div class="class-room">📍 Lab 2</div>
+                </div>
+                <div class="class-card math" data-day="2">
+                    <span class="class-name">Mathematics</span>
+                    <span class="class-info">คณิตศาสตร์พื้นฐาน</span>
+                    <div class="class-room">📍 Room 402</div>
+                </div>
+                <div class="class-card art" data-day="3">
+                    <span class="class-name">Digital Art</span>
+                    <span class="class-info">ศิลปะดิจิทัล</span>
+                    <div class="class-room">📍 Computer Lab</div>
+                </div>
+                <div class="class-card science" data-day="4">
+                    <span class="class-name">Astronomy</span>
+                    <span class="class-info">ดาราศาสตร์</span>
+                    <div class="class-room">📍 Planetarium</div>
+                </div>
+                <div class="class-card english" data-day="5">
+                    <span class="class-name">IELTS Prep</span>
+                    <span class="class-info">ติวสอบ IELTS</span>
+                    <div class="class-room">📍 Room 206</div>
+                </div>
+
+                <!-- Lunch Break -->
+                <div class="time-cell">12:30 - 13:30</div>
+                <div class="header-cell" style="grid-column: span 5; color: var(--secondary); background: rgba(236, 72, 153, 0.05);">พักรับประทานอาหารกลางวัน</div>
+
+                <!-- Row 3: 13:30 - 15:30 -->
+                <div class="time-cell">13:30 - 15:30</div>
+                <div class="class-card thai" data-day="1">
+                    <span class="class-name">Thai Literature</span>
+                    <span class="class-info">วรรณคดีไทย</span>
+                    <div class="class-room">📍 Room 102</div>
+                </div>
+                <div class="class-card science" data-day="2">
+                    <span class="class-name">General Science</span>
+                    <span class="class-info">วิทยาศาสตร์ทั่วไป</span>
+                    <div class="class-room">📍 Room 303</div>
+                </div>
+                <div class="class-card math" data-day="3">
+                    <span class="class-name">Calculus</span>
+                    <span class="class-info">แคลคูลัส 1</span>
+                    <div class="class-room">📍 Room 401</div>
+                </div>
+                <div class="class-card english" data-day="4">
+                    <span class="class-name">English Grammar</span>
+                    <span class="class-info">ไวยากรณ์ภาษาอังกฤษ</span>
+                    <div class="class-room">📍 Room 204</div>
+                </div>
+                <div class="class-card art" data-day="5">
+                    <span class="class-name">Graphic Design</span>
+                    <span class="class-info">การออกแบบกราฟิก</span>
+                    <div class="class-room">📍 Computer Lab</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
